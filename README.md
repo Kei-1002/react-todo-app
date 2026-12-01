@@ -8,11 +8,46 @@ React、TypeScript、Tailwind CSS を使用し、ローカルストレージで�
 
 期限が迫ったり超過した課題があればLimbusCompanyの蜘蛛の巣のキャラクターが期限が迫っている・超過していることを通知で教えてくれます。
 
+<img width="946" height="498" alt="image" src="https://github.com/user-attachments/assets/f7a564ff-4e64-479d-9e99-d5306e1f6138" />
+
+
+<img width="948" height="494" alt="image" src="https://github.com/user-attachments/assets/0ef1909f-362a-4a4f-81ac-207e9cdd8cc2" />
+
+また、期限が何時間後に迫ったら通知するかを設定できます。（168時間前～1時間前）
+
+
+<img width="288" height="117" alt="image" src="https://github.com/user-attachments/assets/68866f54-6d5a-48ae-a080-0aed34a519a6" />
+
+
+
 また、夜に使うことを想定してダークモードを実装しています。
 
-## 開発履歴
+<img width="946" height="493" alt="image" src="https://github.com/user-attachments/assets/7505e554-58a6-4003-9e17-043b1fb9613d" />
 
-- 2026年10月16日：プロジェクト開始
+
+<img width="947" height="497" alt="image" src="https://github.com/user-attachments/assets/ee7c84bc-91e9-4e17-baed-ce1ac1972a00" />
+
+重要度が設定可能で、タスク名が重要度に応じた色に変わります。（ON・OFF可能）
+
+<img width="947" height="494" alt="image" src="https://github.com/user-attachments/assets/1f8d15dd-c074-4a2b-b00a-3b8f4ea7d1a9" />
+
+
+<img width="948" height="502" alt="image" src="https://github.com/user-attachments/assets/48a56d4d-261e-4700-958f-e9fe4b0fa2e4" />
+
+
+<img width="527" height="191" alt="image" src="https://github.com/user-attachments/assets/b6c901cf-b3be-4f4d-941c-ee88f9081787" />
+
+12月1日追記：左上の名前を変更しました。これにより、通知の時のアプリ名も変更しました。
+
+<img width="950" height="497" alt="image" src="https://github.com/user-attachments/assets/ccad76ec-0e87-4469-86f2-1510887aaab7" />
+
+
+
+
+
+## 開発期間
+
+- 2026年10月16日～2026年12月1日（16時間程度）
 - 
 
 ## ライセンス
