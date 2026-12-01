@@ -37,6 +37,11 @@ React、TypeScript、Tailwind CSS を使用し、ローカルストレージで�
 
 <img width="527" height="191" alt="image" src="https://github.com/user-attachments/assets/b6c901cf-b3be-4f4d-941c-ee88f9081787" />
 
+チェックボックスにチェックを入れることでタスクを完了できます。
+
+<img width="949" height="496" alt="image" src="https://github.com/user-attachments/assets/27279ff1-79e0-4abf-a404-49da228032b4" />
+
+
 12月1日追記：左上の名前を変更しました。これにより、通知の時のアプリ名も変更しました。
 
 <img width="950" height="497" alt="image" src="https://github.com/user-attachments/assets/ccad76ec-0e87-4469-86f2-1510887aaab7" />
