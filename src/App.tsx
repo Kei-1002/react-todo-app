@@ -18,6 +18,9 @@ import {
   faBellSlash,
 } from "@fortawesome/free-solid-svg-icons";
 
+// アプリ名
+const APP_TITLE = "蜘蛛の巣TodoApp";
+
 const localStorageKey = "TodoApp";
 const darkModeStorageKey = "TodoApp_DarkMode";
 const userNameStorageKey = "TodoApp_UserName";
@@ -146,7 +149,7 @@ const App = () => {
     return !Number.isNaN(parsed) && parsed >= 1 ? parsed : 24;
   });
 
-  // 同じセッション内で同じ内容の通知を連続通知させないための記録
+  // 同じセッション内で同じ内容の通知を連続発火させないための記録
   const lastNotifiedKeyRef = useRef<string>("");
 
   useEffect(() => {
@@ -237,7 +240,7 @@ const App = () => {
         `子供じゃないんだから、ちゃんと${names}はやりなよ... `, //アラヤ
       ];
       const randomIndex = Math.floor(Math.random() * OVERDUE_MESSAGES.length);
-      new Notification("TodoAppからの通知（期限切れ）", {
+      new Notification(`${APP_TITLE}からの通知（期限切れ）`, {
         body: OVERDUE_MESSAGES[randomIndex],
         tag: "todo-overdue",
       });
@@ -255,7 +258,7 @@ const App = () => {
         `${names}をする時間だ。あと${remainingText}以内にやらなければ、く・へ。`, //良秀
       ];
       const randomIndex = Math.floor(Math.random() * DUE_SOON_MESSAGES.length);
-      new Notification(`TodoAppからの通知（残り${remainingText}）`, {
+      new Notification(`${APP_TITLE}からの通知（残り${remainingText}）`, {
         body: DUE_SOON_MESSAGES[randomIndex],
         tag: `todo-soon-${remainingText}`,
       });
@@ -393,7 +396,7 @@ const App = () => {
       {/* 手前のメインコンテンツ */}
       <div className="relative z-10 mx-auto max-w-2xl">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-          <h1 className="text-2xl font-bold">TodoApp</h1>
+          <h1 className="text-2xl font-bold">{APP_TITLE}</h1>
 
           {/* 右上の各種切り替えボタン群 */}
           <div className="flex flex-wrap items-center gap-2">
