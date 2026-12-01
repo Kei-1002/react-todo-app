@@ -184,7 +184,7 @@ const App = () => {
     const now = dayjs();
     const threshold = now.add(notifyHoursBefore, "hour");
 
-    // ① 期限切れの未完了タスク（deadline < 現在時刻）
+    // 1.期限切れの未完了タスク（deadline < 現在時刻）
     const overdueTodos = todos.filter((todo) => {
       return (
         !todo.isDone &&
@@ -193,7 +193,7 @@ const App = () => {
       );
     });
 
-    // ② 指定した「○時間以内」に期限が迫っている未完了タスク
+    // 2. 指定した「○時間以内」に期限が迫っている未完了タスク
     const approachingTodos = todos.filter((todo) => {
       return (
         !todo.isDone &&
@@ -228,14 +228,14 @@ const App = () => {
 
     let hasNotified = false;
 
-    // ① 期限切れのタスクがある場合（緊急度：高）
+    // 1. 期限切れのタスクがある場合（緊急度：高）
     if (overdueTodos.length > 0) {
       const names = overdueTodos.map((todo) => `「${todo.name}」`).join("と");
       const OVERDUE_MESSAGES = [
-        `師匠から課された課題${names} の期限が過ぎています...遠くから師匠の怒鳴り声が聞こえてきますね...`, //ルチオ
-        `（ビープ音）ど、どうして指令：${names} を遂行しなかったんですか？そ、そうしてはいけないって分かってるのに...`, //ソラ
-        `${names}をやらなかったの！？パパに怒られちゃう...`, //キラ
-        `あら？${names}がまだ完成していないじゃない。マエストロのクリティークに間に合わないわ。`, //アルビナ
+        `師匠から課された課題${names} の期限が過ぎています...遠くから師匠の怒鳴り声が聞こえてきますね...`, //親指の子方ルチオ
+        `（ビープ音）ど、どうして指令：${names} を遂行しなかったんですか？そ、そうしてはいけないって分かってるのに...`, //人差し指の子方ソラ
+        `${names}をやらなかったの！？パパに怒られちゃう...`, //中指の子方キラ
+        `あら？${names}がまだ完成していないじゃない。マエストロのクリティークに間に合わないわ。`, //薬指の子方アルビナ
         `${names}をしなかったんだな...く・への時間だ。 `, //良秀
         `子供じゃないんだから、ちゃんと${names}はやりなよ... `, //アラヤ
       ];
@@ -247,14 +247,14 @@ const App = () => {
       hasNotified = true;
     }
 
-    // ② 残り時間が異なるタスクグループごとに個別の通知を発行（緊急度：中）
+    // 2. 残り時間が異なるタスクグループごとに個別の通知を発行（緊急度：中）
     groupedByRemainingTime.forEach((groupTodos, remainingText) => {
       const names = groupTodos.map((todo) => `「${todo.name}」`).join("と");
       const DUE_SOON_MESSAGES = [
-        `おい、教本。${names}はもう終わったのか？アタシ言ったよな！？あと${remainingText}以内に終わらせろよ！！？？`, //ヴァレンチーナ
-        `（ビープ音）指令： ${names} の期限があと${remainingText}後に迫っているな。そろそろ遂行したほうがいいんじゃないか？`, //リアン
-        `娘ちゃん！！${names}はもう終わったのか！？あと${remainingText}以内だ、まだならパパと一緒に終わらせようぜ！`, //マティアス
-        `あなたの作品：${names}はもう完成したのですか？展示会まであと${remainingText}しかありませんよ？`, //カリスト
+        `おい、教本。${names}はもう終わったのか？アタシ言ったよな！？あと${remainingText}以内に終わらせろよ！！？？`, //親指の親方ヴァレンチーナ
+        `（ビープ音）指令： ${names} の期限があと${remainingText}後に迫っているな。そろそろ遂行したほうがいいんじゃないか？`, //人差し指の親方リアン
+        `娘ちゃん！！${names}はもう終わったのか！？あと${remainingText}以内だ、まだならパパと一緒に終わらせようぜ！`, //中指の親方マティアス
+        `あなたの作品：${names}はもう完成したのですか？展示会まであと${remainingText}しかありませんよ？`, //薬指の親方カリスト
         `${names}をする時間だ。あと${remainingText}以内にやらなければ、く・へ。`, //良秀
       ];
       const randomIndex = Math.floor(Math.random() * DUE_SOON_MESSAGES.length);
